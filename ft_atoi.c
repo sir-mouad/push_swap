@@ -34,8 +34,8 @@ static void	check_str(const char *str, int *check)
 
 int	ft_atoi(const char *str, int *check)
 {
-	int	i;
-	int	sg;
+	int		i;
+	int		sg;
 	long	res;
 
 	i = 0;
